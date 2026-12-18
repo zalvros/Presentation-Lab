@@ -1,0 +1,24 @@
+# Local environments, workspace state & secrets
+.venv/
+.env
+.obsidian/
+03_TOOLS/node_modules/
+03_TOOLS/shared/antialgorithm_history.jsonl
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+
+# Python caches
+**/__pycache__/
+*.pyc
+*.pyo
+
+# Temporary previews & test outputs
+.frontend-slides/
+*.tmp
+*.bak
+slide-*.jpg
+slide-*.png
+!04_PROJECTS/**/renders/*.png
+!04_PROJECTS/**/output/contact_sheet.jpg
